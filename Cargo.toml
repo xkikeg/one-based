@@ -2,8 +2,8 @@
 name = "one-based"
 authors = ["kikeg"]
 version = "1.0.1"
-edition = "2018"
-rust-version = "1.83.0"
+edition = "2024"
+rust-version = "1.85.0"
 license = "Apache-2.0"
 description = "Library providing 1-based unsigned integers."
 repository = "https://github.com/xkikeg/one-based"

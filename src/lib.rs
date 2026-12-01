@@ -31,7 +31,7 @@
 use core::{
     fmt::Display,
     num::{
-        NonZeroU128, NonZeroU16, NonZeroU32, NonZeroU64, NonZeroU8, NonZeroUsize, ParseIntError,
+        NonZeroU8, NonZeroU16, NonZeroU32, NonZeroU64, NonZeroU128, NonZeroUsize, ParseIntError,
     },
     str::FromStr,
 };
@@ -120,7 +120,8 @@ macro_rules! define_one_based {
             /// Input must be greater than zero.
             #[inline]
             pub const unsafe fn from_one_based_unchecked(v: $itype) -> Self {
-                $name(<$nonzerotype>::new_unchecked(v))
+                // SAFETY: the caller guarantees that `v` is non-zero.
+                unsafe { $name(<$nonzerotype>::new_unchecked(v)) }
             }
 
             /// Creates a one-based integer from non-zero 1-based index value.
