@@ -4,7 +4,7 @@ use core::num::{IntErrorKind, NonZeroU16, NonZeroUsize};
 use core::str::FromStr;
 
 use arrayvec::ArrayString;
-use one_based::{OneBasedU128, OneBasedU16, OneBasedU32, OneBasedU64, OneBasedU8, OneBasedUsize};
+use one_based::{OneBasedU8, OneBasedU16, OneBasedU32, OneBasedU64, OneBasedU128, OneBasedUsize};
 
 mod constness {
     use super::*;
