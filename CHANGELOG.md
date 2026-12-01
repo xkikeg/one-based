@@ -6,10 +6,15 @@
 
 ### Changed
 
+### Fixed
+
+## [1.0.1] - 2026-12-01
+
+### Changed
+
 * Minimum supported Rust version is now 1.85.0 (was 1.83.0).
 * Edition is now 2024 (was 2018).
-
-### Fixed
+* `Cargo.toml` now lists the repository, readme and categories, so crates.io shows them.
 
 ## [1.0.0] - 2026-01-13
 
